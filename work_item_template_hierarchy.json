@@ -1,0 +1,1143 @@
+
+"title": "BuildingName_Deployment",
+"type": "Epic",
+"state": "New",
+"area_path": "CSD\\Deployment ADO Template",
+"mapped_involved": "",
+"facility": "",
+"connector_type": "",
+"children": [
+  {
+
+    "title": "Occupancy Connector (OccyName)",
+    "type": "User Story",
+    "state": "New",
+    "area_path": "CSD\\Deployment ADO Template",
+    "mapped_involved": "",
+    "facility": "",
+    "connector_type": "",
+    "children": [
+      {
+  
+        "title": "Data Review - Ready to Deploy",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "PlaceMapping within Mapped / Rule Based Place Mappings",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Configure the connector in mapped with client credentials",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "tustomer",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "tWillow via A&A - Connetor, Spaces , Assets & Capabilities",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Gap Analysis - Diagnose data that did not align",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Enable Insights, Connector Status, Dashboard & Data Egress",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Validate the Shapes & QA/QC",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      }
+    ]
+  },
+  {
+
+    "title": "Spatial Data",
+    "type": "User Story",
+    "state": "New",
+    "area_path": "CSD\\Deployment ADO Template",
+    "mapped_involved": "",
+    "facility": "",
+    "connector_type": "",
+    "children": [
+      {
+  
+        "title": "Author & Upload a 3D Lightview Model",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Exports & Uploads to the WillowApp",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "tiews / QAQC Checks",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Plumbing - Asset ID Alignment & Creating Views",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Fire Alarm - Asset ID Alignment & Creating Views",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Security - Creating Views",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Topography - Creating Views",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Vertical Transportation - Creating Views",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Fire - Asset ID Alignment & Creating Views",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "t- Asset ID Alignment & Creating Views",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Building Maintainance Units - Creating Views",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Mechanical - Asset ID Alignment & Creating Views",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Architecture - Asset ID Alignment & Creating Views",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "SIte - Creating Views",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Electrical - Asset ID Alignment & Creating Views",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "BIM Quality Assessment / GAP Analysis",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Structure - Creating Views",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Color Coding If Required",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      }
+    ]
+  },
+  {
+
+    "title": "CMMS Connector - Pulling Assets",
+    "type": "User Story",
+    "state": "New",
+    "area_path": "CSD\\Deployment ADO Template",
+    "mapped_involved": "",
+    "facility": "",
+    "connector_type": "",
+    "children": [
+      {
+  
+        "title": "Pull\u00a0 Assets from CMMS/IWMS",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Asset Category Place Mapping (Asset Types) in the Source Connector",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Merge all dupe assest (BMS, Drawings, CMMS.) via Expert Center",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Configure the Asset's Source connector to include the Building",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      }
+    ]
+  },
+  {
+
+    "title": "Metering - Energy Star",
+    "type": "User Story",
+    "state": "New",
+    "area_path": "CSD\\Deployment ADO Template",
+    "mapped_involved": "",
+    "facility": "",
+    "connector_type": "",
+    "children": [
+      {
+  
+        "title": "Model UPS twins to host Energy Star virtual meters and establish relationships",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Engineering/Dashboarding team to send energy star data to Mapped for upload",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Request list of Energy Star meters to be tracked from client",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Verify meter relationships with relevant assets",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "tilities for each meter and establish relationships",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Enable Energy Star building connector via Mapped",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Verify capabilities are ingested and inform Dashboarding team",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Review Utilivisor Meters scan data",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      }
+    ]
+  },
+  {
+
+    "title": "CMMS Connector - Pushing Assets",
+    "type": "User Story",
+    "state": "New",
+    "area_path": "CSD\\Deployment ADO Template",
+    "mapped_involved": "",
+    "facility": "",
+    "connector_type": "",
+    "children": [
+      {
+  
+        "title": "Asset Category Place Mapping (Asset Types) in the Destination Connector",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Push Assets into\u00a0CMMS",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Configure the Asset's destination connector to include the Building",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Ensure Asset-to-Space compliancewith CMMS (LocatedIns)",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Merge all dupe assest (BMS, Drawings, Etc.) via Expert Center",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      }
+    ]
+  },
+  {
+
+    "title": "CMMS Connector - Enable Tickets",
+    "type": "User Story",
+    "state": "New",
+    "area_path": "CSD\\Deployment ADO Template",
+    "mapped_involved": "",
+    "facility": "",
+    "connector_type": "",
+    "children": [
+      {
+  
+        "title": "P&E - Update the Willow App admin settings for \"Ticketing Enabled\" & \"Mapped ticket integration enabled\"",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Ensure configuration & Place Mapping of the Buildings for all (4) Connectors in Mapped",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Ensure Space Compliance w/ Willow+Mapped+CMMS",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "P&E - generates the Webhook\u00a0 to communicate w/ Mapped. Enable Ticket Filtering in the UI",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "P&E - Mapped <> Willow sync align on Work Order Categories",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "P&E - Willow Configuration - Add a Work Order Identity parameter to the Building Twin, for syncing MetaData",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Configure the Willow ticket destination connector for Work Order Field Mappings. D&A to self-serve credentials",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Configure the Work Order destination connector for Work Order Field Mapping",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Update the Willow App Ticket Settings. Customer input req'd, One-time config",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      }
+    ]
+  },
+  {
+
+    "title": "Outstanding RFI Returns",
+    "type": "User Story",
+    "state": "New",
+    "area_path": "CSD\\Deployment ADO Template",
+    "mapped_involved": "",
+    "facility": "",
+    "connector_type": "",
+    "children": []
+  },
+  {
+
+    "title": "WattTime Connector",
+    "type": "User Story",
+    "state": "New",
+    "area_path": "CSD\\Deployment ADO Template",
+    "mapped_involved": "",
+    "facility": "",
+    "connector_type": "",
+    "children": [
+      {
+  
+        "tregions via A&A",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Configure WattTime settings in Mapped Console",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Add and enable WattTime connector in Mapped Console",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Enable relevant calculated points & Skills via Activate",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "tilities via A&A",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Verify site coordinates and address are correct",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      }
+    ]
+  },
+  {
+
+    "title": "Arcadia Connector",
+    "type": "User Story",
+    "state": "New",
+    "area_path": "CSD\\Deployment ADO Template",
+    "mapped_involved": "",
+    "facility": "",
+    "connector_type": "",
+    "children": [
+      {
+  
+        "title": "Engineering team to configure Arcadia connector",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Create Twins - Company, Utility Account, Meters, Capabilities",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "tdia connector via Marketplace",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Verify utility account credentials are added into ARC Arcadia platform",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Perform Arcadia scan",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      }
+    ]
+  },
+  {
+
+    "title": "Static Data",
+    "type": "User Story",
+    "state": "New",
+    "area_path": "CSD\\Deployment ADO Template",
+    "mapped_involved": "",
+    "facility": "",
+    "connector_type": "",
+    "children": [
+      {
+  
+        "title": "Create ASSETs <IsFedBy> ASSETs",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Compile all source inputs (Site Profile, CMMS, Mapped Data, Closeout Docs)",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "tesolve all Duplicate ASSETs",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Create HVACZones > Comfort Dashboard",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Create all DOCUMENT Twins > Copilot Enablement",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Resolve Remaining Gaps in the Site Profile",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Create ASSETs <HasDocument> DOCUMENTs > Copilot Enablement",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Create ASSETs <LocatedIn> SPACEs",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Create SPACEs (Room Twins) <IsPartOf> & Source-of-Truth",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Enrich ASSETs with STP Granular Static Data",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Create ASSETs <IncludedIn> ASSETs - MEPf System Modelling",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      }
+    ]
+  },
+  {
+
+    "title": "Weatherbit Connector",
+    "type": "User Story",
+    "state": "New",
+    "area_path": "CSD\\Deployment ADO Template",
+    "mapped_involved": "",
+    "facility": "",
+    "connector_type": "",
+    "children": [
+      {
+  
+        "title": "Verify site coordinates and address are correct",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Add and enable Weatherbit connector in Mapped Console",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "tilities via A&A",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Establish servedBy relationships to building twin",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Enable relevant calculated points (ie: degree days) & Skills via Activate",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "tal Weather Station assets via A&A",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      }
+    ]
+  },
+  {
+
+    "title": "BMS Connector (Mapped UG)",
+    "type": "User Story",
+    "state": "New",
+    "area_path": "CSD\\Deployment ADO Template",
+    "mapped_involved": "",
+    "facility": "",
+    "connector_type": "",
+    "children": [
+      {
+  
+        "title": "Resolve Array Errors",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "A&A Ingestion + Syncs",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "QAQC Skill Binding",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Skill Bindings Reviews",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": [
+          {
+      
+            "title": "Water Skill Binding + Syncs",
+            "type": "Sub Task",
+            "state": "New",
+            "area_path": "CSD\\Deployment ADO Template",
+            "mapped_involved": "",
+            "facility": "",
+            "connector_type": "",
+            "children": []
+          },
+          {
+      
+            "title": "High Priority Skill Binding + Syncs",
+            "type": "Sub Task",
+            "state": "New",
+            "area_path": "CSD\\Deployment ADO Template",
+            "mapped_involved": "",
+            "facility": "",
+            "connector_type": "",
+            "children": []
+          },
+          {
+      
+            "title": "Air Skill Binding + Syncs",
+            "type": "Sub Task",
+            "state": "New",
+            "area_path": "CSD\\Deployment ADO Template",
+            "mapped_involved": "",
+            "facility": "",
+            "connector_type": "",
+            "children": []
+          },
+          {
+      
+            "title": "Energy / Metering + Syncs",
+            "type": "Sub Task",
+            "state": "New",
+            "area_path": "CSD\\Deployment ADO Template",
+            "mapped_involved": "",
+            "facility": "",
+            "connector_type": "",
+            "children": []
+          }
+        ]
+      },
+      {
+  
+        "title": "Validate Quantities in A&A",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      },
+      {
+  
+        "title": "Classification (Mapped)",
+        "type": "Task",
+        "state": "New",
+        "area_path": "CSD\\Deployment ADO Template",
+        "mapped_involved": "",
+        "facility": "",
+        "connector_type": "",
+        "children": []
+      }
+    ]
+  }
